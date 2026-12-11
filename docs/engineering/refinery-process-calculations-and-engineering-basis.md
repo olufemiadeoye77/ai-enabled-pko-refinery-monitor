@@ -4238,6 +4238,17 @@ recorded observation satisfying the defined comparison. It is not
 necessarily the exact physical time at which the pressure crossed
 the reference between samples.
 
+A single valid observation satisfying the defined pressure
+reference demonstrates that the reference was reached at that
+recorded observation. It does not establish that the pressure
+was maintained at or beyond the reference for any subsequent
+period.
+
+Any future calculation of time maintained at a defined pressure
+reference must use a separately documented observation period,
+pressure comparison rule, valid sampling coverage and
+engineering-approved acceptance basis.
+
 Reporting states:
 
 - ACHIEVED: a valid measurement demonstrates that the defined
