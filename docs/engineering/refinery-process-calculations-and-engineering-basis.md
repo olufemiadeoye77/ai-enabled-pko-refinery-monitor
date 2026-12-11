@@ -891,6 +891,22 @@ Potential applications include:
 The actual material and applicable process route must
 be identified for each calculation instance.
 
+The oil-mass denominator must represent oil processed
+within the same defined process boundary and reporting
+period as the material-consumption numerator.
+
+The material and oil quantities must correspond to the
+same applicable process route and calculation instance.
+For example, material consumed in a specific process
+section must not automatically be divided by whole-
+refinery throughput unless that wider boundary is
+explicitly justified and documented.
+
+Where the required oil-throughput quantity is unavailable,
+invalid or zero, specific consumption must not be
+calculated. The result must retain an appropriate
+unavailable or invalid calculation status.
+
 Required inputs:
 
 - Material consumed during the reporting period.
