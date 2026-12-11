@@ -1787,6 +1787,17 @@ Each input must retain its process-variable identifier,
 measurement location, measurement source, unit, timestamp
 and verification status.
 
+For filtration-feed and filtrate measurements, identify
+whether the measured quantity represents the oil phase
+alone or a combined stream containing oil, bleaching earth,
+suspended solids or other materials.
+
+A total stream mass or volumetric flow measurement must
+not automatically be classified as oil mass or oil
+volumetric flow. Any conversion to an oil-phase quantity
+requires a validated measurement, separation or analytical
+basis appropriate to the stream and reporting period.
+
 Pressure measurements must retain their reference basis,
 such as gauge or absolute pressure.
 
@@ -1842,6 +1853,17 @@ Purpose:
 
 Determine the rate at which oil passes through
 a defined filtration stage.
+
+The flow measurement must represent the oil phase
+if the result is reported as an oil filtration rate.
+Where the measured feed contains oil and suspended
+bleaching material, combined-stream flow must not
+automatically be treated as oil volumetric flow.
+
+A combined-stream measurement may be used only where
+the calculation is explicitly identified as a total
+slurry or stream rate, or where a validated method
+establishes the corresponding oil-phase flow.
 
 Where volumetric flow and effective filtration area
 are available:
@@ -1916,8 +1938,21 @@ Filter throughput per cycle (MT) =
 Integrated oil mass entering the defined filter
 boundary during the cycle (kg) / 1,000
 
-Where only volume is measured, conversion to mass
-requires an applicable verified oil-density value.
+The integrated quantity must represent oil mass,
+not automatically the total mass of an oil-and-solids
+filtration-feed stream.
+
+Where the available measurement represents a combined
+stream, an appropriate validated composition or
+separation basis is required to establish oil mass.
+If that basis is unavailable, oil throughput per cycle
+must remain INCOMPLETE or unavailable rather than
+being reported from the uncorrected combined-stream
+quantity.
+
+Where only oil-phase volume is measured, conversion
+to mass requires an applicable verified oil-density
+value.
 
 Each cycle must have a unique identifier or traceable
 start and end timestamps.
@@ -1939,7 +1974,8 @@ Validation requirements:
 - Missing cycle timestamps or flow data shall result
   in an incomplete or unavailable result.
 
-Throughput per cycle is an observed process quantity.
+Throughput per cycle is a calculated process quantity
+derived from measured or validated oil-phase inputs.
 It does not independently establish filter capacity
 or an approved filter loading limit.
 
@@ -2034,6 +2070,16 @@ Apparent filtration oil recovery (%) =
 
 Filtered-oil mass leaving the defined boundary /
 Oil mass entering the same boundary × 100
+
+The numerator and denominator must represent oil mass,
+not uncorrected total masses of combined streams
+containing oil and suspended solids.
+
+Where either measurement represents a combined stream,
+a validated method must establish the oil-phase mass
+before the apparent oil-recovery calculation is made.
+If the oil-phase mass cannot be established, the
+calculation must remain INCOMPLETE or unavailable.
 
 The calculation must use compatible reporting periods,
 consistent mass units and the same process boundary.
